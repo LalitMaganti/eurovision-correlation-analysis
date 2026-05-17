@@ -1,8 +1,8 @@
 # eurovision-correlation-analysis
 
-Which country *voted* the best at Eurovision? That is, which country's allocation of points most closely matched the final ranking the contest actually ended up with?
+Companion code for the blog post [Which country voted the best at Eurovision?](https://lalitm.com/post/which-country-voted-best-at-eurovision/), which asks: which country's allocation of points most closely matched the final ranking the contest actually ended up with?
 
-This repo computes a per-country voting-quality score across the 2016–2025 era (9 contests under the current 50/50 jury/televote rules). Blog write-up: [lalitm.com/which-country-voted-best-at-eurovision/](https://lalitm.com/which-country-voted-best-at-eurovision/).
+This repo computes a per-country voting-quality score across the 2016–2025 era (9 contests under the current 50/50 jury/televote rules).
 
 ## Result
 
